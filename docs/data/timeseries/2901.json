@@ -3714,13 +3714,27 @@
     "code": "2901",
     "name": "欣欣",
     "market": "TWSE",
+    "foreign_ratio": 0.57,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.02709763196158639,
+    "three_inst_ratio": 0.5970976319615864,
+    "foreign_net": -1000,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": 0.02863094872118488
+  },
+  {
+    "date": "2026-12-03",
+    "code": "2901",
+    "name": "欣欣",
+    "market": "TWSE",
     "foreign_ratio": 0.0,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.0,
-    "foreign_net": -1000,
+    "foreign_net": 10000,
     "trust_net": 0,
-    "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.5684666832404015
+    "dealer_net": -3000,
+    "three_inst_ratio_change_20": -0.5784666832404015
   }
 ]

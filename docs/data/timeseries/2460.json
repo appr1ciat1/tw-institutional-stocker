@@ -4190,13 +4190,27 @@
     "code": "2460",
     "name": "建通",
     "market": "TWSE",
+    "foreign_ratio": 1.38,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.05614539007092198,
+    "three_inst_ratio": 1.4361453900709218,
+    "foreign_net": -58000,
+    "trust_net": 0,
+    "dealer_net": 1000,
+    "three_inst_ratio_change_20": -0.020591016548463514
+  },
+  {
+    "date": "2026-12-03",
+    "code": "2460",
+    "name": "建通",
+    "market": "TWSE",
     "foreign_ratio": 0.0,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.0,
-    "foreign_net": -58000,
+    "foreign_net": 51000,
     "trust_net": 0,
-    "dealer_net": 1000,
-    "three_inst_ratio_change_20": -1.4567364066193853
+    "dealer_net": -2000,
+    "three_inst_ratio_change_20": -1.4655543735224585
   }
 ]

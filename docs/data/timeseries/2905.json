@@ -4176,13 +4176,27 @@
     "code": "2905",
     "name": "三商",
     "market": "TWSE",
+    "foreign_ratio": 5.04,
+    "trust_ratio": 0.030350197063694444,
+    "dealer_ratio": -0.046962201809640315,
+    "three_inst_ratio": 5.023387995254054,
+    "foreign_net": 63000,
+    "trust_net": 0,
+    "dealer_net": -11000,
+    "three_inst_ratio_change_20": -0.5850146577447495
+  },
+  {
+    "date": "2026-12-03",
+    "code": "2905",
+    "name": "三商",
+    "market": "TWSE",
     "foreign_ratio": 0.0,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.0,
-    "foreign_net": 63000,
+    "foreign_net": 33278,
     "trust_net": 0,
-    "dealer_net": -11000,
-    "three_inst_ratio_change_20": -5.608402652998803
+    "dealer_net": 2000,
+    "three_inst_ratio_change_20": -5.68047068387873
   }
 ]
