@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-24T19:58:45.485587",
+  "updated": "2026-12-25T17:15:28.484194",
   "date": "2026-12-24",
-  "coverage": 313,
+  "coverage": 298,
   "note": "主力=每日前15大買超+前15大賣超分點合計(張)；僅涵蓋爬取清單(熱門股+法人榜活躍股)",
   "windows": {
     "3": [
@@ -222,14 +222,6 @@
         "days": 1
       },
       {
-        "code": "2880",
-        "name": "華南金",
-        "market": "TWSE",
-        "net_lots": 2312,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
         "code": "2887",
         "name": "台新新光金",
         "market": "TWSE",
@@ -266,14 +258,6 @@
         "name": "力積電",
         "market": "TWSE",
         "net_lots": 1851,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
-        "code": "3105",
-        "name": "穩懋",
-        "market": "TPEX",
-        "net_lots": 1812,
         "n_brokers": 30,
         "days": 1
       },
@@ -326,14 +310,6 @@
         "days": 2
       },
       {
-        "code": "2301",
-        "name": "光寶科",
-        "market": "TWSE",
-        "net_lots": 1407,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
         "code": "2317",
         "name": "鴻海",
         "market": "TWSE",
@@ -370,14 +346,6 @@
         "name": "仁寶",
         "market": "TWSE",
         "net_lots": 1009,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
-        "code": "2313",
-        "name": "華通",
-        "market": "TWSE",
-        "net_lots": 947,
         "n_brokers": 30,
         "days": 1
       },
@@ -422,36 +390,12 @@
         "days": 1
       },
       {
-        "code": "6669",
-        "name": "緯穎",
-        "market": "TWSE",
-        "net_lots": 659,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
-        "code": "1229",
-        "name": "聯華",
-        "market": "TWSE",
-        "net_lots": 630,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
         "code": "2615",
         "name": "萬海",
         "market": "TWSE",
         "net_lots": 608,
         "n_brokers": 47,
         "days": 2
-      },
-      {
-        "code": "2376",
-        "name": "技嘉",
-        "market": "TWSE",
-        "net_lots": 524,
-        "n_brokers": 30,
-        "days": 1
       },
       {
         "code": "3006",
@@ -542,14 +486,6 @@
         "days": 1
       },
       {
-        "code": "2615",
-        "name": "萬海",
-        "market": "TWSE",
-        "net_lots": 144,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
         "code": "2603",
         "name": "長榮",
         "market": "TWSE",
@@ -614,14 +550,6 @@
         "days": 1
       },
       {
-        "code": "3034",
-        "name": "聯詠",
-        "market": "TWSE",
-        "net_lots": -56,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
         "code": "2885",
         "name": "元大金",
         "market": "TWSE",
@@ -674,14 +602,6 @@
         "name": "台灣大",
         "market": "TWSE",
         "net_lots": -193,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
-        "code": "3481",
-        "name": "群創",
-        "market": "TWSE",
-        "net_lots": -195,
         "n_brokers": 30,
         "days": 1
       },
@@ -774,14 +694,6 @@
         "days": 2
       },
       {
-        "code": "3006",
-        "name": "晶豪科",
-        "market": "TWSE",
-        "net_lots": -513,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
         "code": "3189",
         "name": "景碩",
         "market": "TWSE",
@@ -818,14 +730,6 @@
         "name": "臻鼎-KY",
         "market": "TWSE",
         "net_lots": -697,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
-        "code": "6285",
-        "name": "啟碁",
-        "market": "TWSE",
-        "net_lots": -701,
         "n_brokers": 30,
         "days": 1
       },
@@ -876,14 +780,6 @@
         "net_lots": -950,
         "n_brokers": 46,
         "days": 2
-      },
-      {
-        "code": "1402",
-        "name": "遠東新",
-        "market": "TWSE",
-        "net_lots": -951,
-        "n_brokers": 30,
-        "days": 1
       },
       {
         "code": "2903",
@@ -980,14 +876,6 @@
         "net_lots": -1607,
         "n_brokers": 45,
         "days": 2
-      },
-      {
-        "code": "2891",
-        "name": "中信金",
-        "market": "TWSE",
-        "net_lots": -1707,
-        "n_brokers": 30,
-        "days": 1
       },
       {
         "code": "1815",
@@ -1228,14 +1116,6 @@
         "net_lots": -5416,
         "n_brokers": 46,
         "days": 2
-      },
-      {
-        "code": "2884",
-        "name": "玉山金",
-        "market": "TWSE",
-        "net_lots": -5435,
-        "n_brokers": 30,
-        "days": 1
       },
       {
         "code": "3037",
@@ -1712,14 +1592,6 @@
         "days": 1
       },
       {
-        "code": "2880",
-        "name": "華南金",
-        "market": "TWSE",
-        "net_lots": 2312,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
         "code": "2451",
         "name": "創見",
         "market": "TWSE",
@@ -1748,14 +1620,6 @@
         "name": "力積電",
         "market": "TWSE",
         "net_lots": 1851,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
-        "code": "3105",
-        "name": "穩懋",
-        "market": "TPEX",
-        "net_lots": 1812,
         "n_brokers": 30,
         "days": 1
       },
@@ -1798,14 +1662,6 @@
         "net_lots": 1594,
         "n_brokers": 62,
         "days": 4
-      },
-      {
-        "code": "2301",
-        "name": "光寶科",
-        "market": "TWSE",
-        "net_lots": 1407,
-        "n_brokers": 30,
-        "days": 1
       },
       {
         "code": "1101",
@@ -1852,14 +1708,6 @@
         "name": "仁寶",
         "market": "TWSE",
         "net_lots": 1009,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
-        "code": "2313",
-        "name": "華通",
-        "market": "TWSE",
-        "net_lots": 947,
         "n_brokers": 30,
         "days": 1
       },
@@ -1920,14 +1768,6 @@
         "days": 1
       },
       {
-        "code": "6669",
-        "name": "緯穎",
-        "market": "TWSE",
-        "net_lots": 659,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
         "code": "3006",
         "name": "晶豪科",
         "market": "TWSE",
@@ -1936,28 +1776,12 @@
         "days": 4
       },
       {
-        "code": "1229",
-        "name": "聯華",
-        "market": "TWSE",
-        "net_lots": 630,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
         "code": "5347",
         "name": "世界",
         "market": "TPEX",
         "net_lots": 544,
         "n_brokers": 50,
         "days": 2
-      },
-      {
-        "code": "2376",
-        "name": "技嘉",
-        "market": "TWSE",
-        "net_lots": 524,
-        "n_brokers": 30,
-        "days": 1
       },
       {
         "code": "2535",
@@ -2040,14 +1864,6 @@
         "days": 4
       },
       {
-        "code": "2615",
-        "name": "萬海",
-        "market": "TWSE",
-        "net_lots": 144,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
         "code": "2603",
         "name": "長榮",
         "market": "TWSE",
@@ -2128,14 +1944,6 @@
         "days": 1
       },
       {
-        "code": "3034",
-        "name": "聯詠",
-        "market": "TWSE",
-        "net_lots": -56,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
         "code": "2379",
         "name": "瑞昱",
         "market": "TWSE",
@@ -2180,14 +1988,6 @@
         "name": "台灣大",
         "market": "TWSE",
         "net_lots": -193,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
-        "code": "3481",
-        "name": "群創",
-        "market": "TWSE",
-        "net_lots": -195,
         "n_brokers": 30,
         "days": 1
       },
@@ -2256,14 +2056,6 @@
         "days": 1
       },
       {
-        "code": "3006",
-        "name": "晶豪科",
-        "market": "TWSE",
-        "net_lots": -513,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
         "code": "3189",
         "name": "景碩",
         "market": "TWSE",
@@ -2312,14 +2104,6 @@
         "days": 1
       },
       {
-        "code": "6285",
-        "name": "啟碁",
-        "market": "TWSE",
-        "net_lots": -701,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
         "code": "55",
         "name": "",
         "market": "",
@@ -2340,14 +2124,6 @@
         "name": "欣銓",
         "market": "TPEX",
         "net_lots": -902,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
-        "code": "1402",
-        "name": "遠東新",
-        "market": "TWSE",
-        "net_lots": -951,
         "n_brokers": 30,
         "days": 1
       },
@@ -2430,14 +2206,6 @@
         "net_lots": -1701,
         "n_brokers": 57,
         "days": 3
-      },
-      {
-        "code": "2891",
-        "name": "中信金",
-        "market": "TWSE",
-        "net_lots": -1707,
-        "n_brokers": 30,
-        "days": 1
       },
       {
         "code": "4915",
@@ -2612,14 +2380,6 @@
         "name": "南亞科",
         "market": "TWSE",
         "net_lots": -5147,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
-        "code": "2884",
-        "name": "玉山金",
-        "market": "TWSE",
-        "net_lots": -5435,
         "n_brokers": 30,
         "days": 1
       },
@@ -3090,14 +2850,6 @@
         "days": 1
       },
       {
-        "code": "2880",
-        "name": "華南金",
-        "market": "TWSE",
-        "net_lots": 2312,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
         "code": "2882",
         "name": "國泰金",
         "market": "TWSE",
@@ -3126,14 +2878,6 @@
         "name": "力積電",
         "market": "TWSE",
         "net_lots": 1851,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
-        "code": "3105",
-        "name": "穩懋",
-        "market": "TPEX",
-        "net_lots": 1812,
         "n_brokers": 30,
         "days": 1
       },
@@ -3176,14 +2920,6 @@
         "net_lots": 1464,
         "n_brokers": 123,
         "days": 9
-      },
-      {
-        "code": "2301",
-        "name": "光寶科",
-        "market": "TWSE",
-        "net_lots": 1407,
-        "n_brokers": 30,
-        "days": 1
       },
       {
         "code": "6505",
@@ -3246,14 +2982,6 @@
         "name": "仁寶",
         "market": "TWSE",
         "net_lots": 1009,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
-        "code": "2313",
-        "name": "華通",
-        "market": "TWSE",
-        "net_lots": 947,
         "n_brokers": 30,
         "days": 1
       },
@@ -3328,30 +3056,6 @@
         "net_lots": 718,
         "n_brokers": 102,
         "days": 8
-      },
-      {
-        "code": "6669",
-        "name": "緯穎",
-        "market": "TWSE",
-        "net_lots": 659,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
-        "code": "1229",
-        "name": "聯華",
-        "market": "TWSE",
-        "net_lots": 630,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
-        "code": "2376",
-        "name": "技嘉",
-        "market": "TWSE",
-        "net_lots": 524,
-        "n_brokers": 30,
-        "days": 1
       },
       {
         "code": "2603",
@@ -3474,14 +3178,6 @@
         "days": 1
       },
       {
-        "code": "2615",
-        "name": "萬海",
-        "market": "TWSE",
-        "net_lots": 144,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
         "code": "2603",
         "name": "長榮",
         "market": "TWSE",
@@ -3562,14 +3258,6 @@
         "days": 1
       },
       {
-        "code": "3034",
-        "name": "聯詠",
-        "market": "TWSE",
-        "net_lots": -56,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
         "code": "2379",
         "name": "瑞昱",
         "market": "TWSE",
@@ -3598,14 +3286,6 @@
         "name": "台灣大",
         "market": "TWSE",
         "net_lots": -193,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
-        "code": "3481",
-        "name": "群創",
-        "market": "TWSE",
-        "net_lots": -195,
         "n_brokers": 30,
         "days": 1
       },
@@ -3698,14 +3378,6 @@
         "days": 8
       },
       {
-        "code": "3006",
-        "name": "晶豪科",
-        "market": "TWSE",
-        "net_lots": -513,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
         "code": "3189",
         "name": "景碩",
         "market": "TWSE",
@@ -3726,14 +3398,6 @@
         "name": "臻鼎-KY",
         "market": "TWSE",
         "net_lots": -697,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
-        "code": "6285",
-        "name": "啟碁",
-        "market": "TWSE",
-        "net_lots": -701,
         "n_brokers": 30,
         "days": 1
       },
@@ -3782,14 +3446,6 @@
         "name": "台灣高鐵",
         "market": "TWSE",
         "net_lots": -882,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
-        "code": "1402",
-        "name": "遠東新",
-        "market": "TWSE",
-        "net_lots": -951,
         "n_brokers": 30,
         "days": 1
       },
@@ -3896,14 +3552,6 @@
         "net_lots": -1701,
         "n_brokers": 57,
         "days": 3
-      },
-      {
-        "code": "2891",
-        "name": "中信金",
-        "market": "TWSE",
-        "net_lots": -1707,
-        "n_brokers": 30,
-        "days": 1
       },
       {
         "code": "2912",
@@ -4086,14 +3734,6 @@
         "name": "南亞科",
         "market": "TWSE",
         "net_lots": -5147,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
-        "code": "2884",
-        "name": "玉山金",
-        "market": "TWSE",
-        "net_lots": -5435,
         "n_brokers": 30,
         "days": 1
       },
@@ -4756,14 +4396,6 @@
         "days": 1
       },
       {
-        "code": "2880",
-        "name": "華南金",
-        "market": "TWSE",
-        "net_lots": 2312,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
         "code": "2542",
         "name": "興富發",
         "market": "TWSE",
@@ -4786,14 +4418,6 @@
         "net_lots": 1966,
         "n_brokers": 161,
         "days": 17
-      },
-      {
-        "code": "3105",
-        "name": "穩懋",
-        "market": "TPEX",
-        "net_lots": 1812,
-        "n_brokers": 30,
-        "days": 1
       },
       {
         "code": "0052",
@@ -4866,14 +4490,6 @@
         "net_lots": 1438,
         "n_brokers": 47,
         "days": 2
-      },
-      {
-        "code": "2301",
-        "name": "光寶科",
-        "market": "TWSE",
-        "net_lots": 1407,
-        "n_brokers": 30,
-        "days": 1
       },
       {
         "code": "4979",
@@ -4964,14 +4580,6 @@
         "days": 19
       },
       {
-        "code": "2313",
-        "name": "華通",
-        "market": "TWSE",
-        "net_lots": 947,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
         "code": "2308",
         "name": "台達電",
         "market": "TWSE",
@@ -5044,36 +4652,12 @@
         "days": 2
       },
       {
-        "code": "6669",
-        "name": "緯穎",
-        "market": "TWSE",
-        "net_lots": 659,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
-        "code": "1229",
-        "name": "聯華",
-        "market": "TWSE",
-        "net_lots": 630,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
         "code": "6173",
         "name": "信昌電",
         "market": "TPEX",
         "net_lots": 554,
         "n_brokers": 52,
         "days": 2
-      },
-      {
-        "code": "2376",
-        "name": "技嘉",
-        "market": "TWSE",
-        "net_lots": 524,
-        "n_brokers": 30,
-        "days": 1
       },
       {
         "code": "5289",
@@ -5280,14 +4864,6 @@
         "name": "金像電",
         "market": "TWSE",
         "net_lots": 151,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
-        "code": "2615",
-        "name": "萬海",
-        "market": "TWSE",
-        "net_lots": 144,
         "n_brokers": 30,
         "days": 1
       },
@@ -5660,14 +5236,6 @@
         "days": 1
       },
       {
-        "code": "3034",
-        "name": "聯詠",
-        "market": "TWSE",
-        "net_lots": -56,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
         "code": "4167",
         "name": "松瑞藥",
         "market": "TPEX",
@@ -5844,14 +5412,6 @@
         "days": 1
       },
       {
-        "code": "3481",
-        "name": "群創",
-        "market": "TWSE",
-        "net_lots": -195,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
         "code": "4958",
         "name": "臻鼎-KY",
         "market": "TWSE",
@@ -5964,14 +5524,6 @@
         "days": 1
       },
       {
-        "code": "3006",
-        "name": "晶豪科",
-        "market": "TWSE",
-        "net_lots": -513,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
         "code": "3189",
         "name": "景碩",
         "market": "TWSE",
@@ -6036,14 +5588,6 @@
         "days": 1
       },
       {
-        "code": "6285",
-        "name": "啟碁",
-        "market": "TWSE",
-        "net_lots": -701,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
         "code": "3665",
         "name": "貿聯-KY",
         "market": "TWSE",
@@ -6090,14 +5634,6 @@
         "net_lots": -908,
         "n_brokers": 94,
         "days": 8
-      },
-      {
-        "code": "1402",
-        "name": "遠東新",
-        "market": "TWSE",
-        "net_lots": -951,
-        "n_brokers": 30,
-        "days": 1
       },
       {
         "code": "6290",
@@ -6160,14 +5696,6 @@
         "name": "臺企銀",
         "market": "TWSE",
         "net_lots": -1602,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
-        "code": "2891",
-        "name": "中信金",
-        "market": "TWSE",
-        "net_lots": -1707,
         "n_brokers": 30,
         "days": 1
       },
@@ -6376,14 +5904,6 @@
         "name": "南亞科",
         "market": "TWSE",
         "net_lots": -5147,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
-        "code": "2884",
-        "name": "玉山金",
-        "market": "TWSE",
-        "net_lots": -5435,
         "n_brokers": 30,
         "days": 1
       },
